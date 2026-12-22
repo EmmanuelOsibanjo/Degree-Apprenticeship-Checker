@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.vscode/
+*.db
+*.db-journal
+salaries.png
+deadlines.png
