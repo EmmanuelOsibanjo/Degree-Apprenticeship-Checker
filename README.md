@@ -1,6 +1,6 @@
-# Degree Apprenticeship Tracker
+# Degree-Apprenticeship-Checker
 
-A small Python and SQLite command-line tool for tracking degree apprenticeship listings. It can import listings from CSV, show upcoming closing dates, search by location, summarize salaries, and generate charts.
+Python and SQLite command-line tool that tracks UK degree apprenticeship deadlines, compares salaries and charts the results.
 
 ## Requirements
 
